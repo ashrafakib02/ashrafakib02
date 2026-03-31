@@ -1,5 +1,80 @@
-# 💫 About Me:
-👋 Introduction<br><br>Hi, I’m Ashraful Islam — a full-stack developer focused on building scalable backend systems and production-ready SaaS applications.<br><br>Over the past 5+ years, I’ve worked across Bangladesh, India, and Sri Lanka, developing mobile, web, and Web-GIS solutions for real-world use cases — including systems used in government and large-scale infrastructure projects. My work has consistently focused on improving efficiency, reducing processing time, and delivering reliable systems that actually perform under real-world conditions.<br><br>I specialize in Node.js, PostgreSQL (Prisma), and React-based stacks, with a strong emphasis on clean architecture, API design, and system scalability. I enjoy designing backend systems that are not just functional, but structured, secure, and easy to maintain — the kind of systems teams can confidently build on.<br><br>These days, I’m building production-style projects — multi-tenant SaaS platforms, secure REST APIs, and full-stack applications with authentication, analytics, and CI/CD — to reflect how modern software is actually engineered in real environments.<br><br>⚡ A Bit About How I Work<br><br>I like solving problems where:<br><br>systems need to scale<br>data needs to be reliable<br>and small backend decisions have big real-world impact<br><br>I pay attention to:<br><br>clean separation of concerns<br>performance and query efficiency<br>security and production readiness<br>🧙‍♂️ Developer Lore (Just for Fun)<br>🏠 House: Gryffindor — I build, ship, and figure things out under pressure<br>🪄 Wand: Node.js + Express + PostgreSQL (Prisma)<br>📜 Spellbook: REST APIs, JWT Auth, CI/CD pipelines<br>🧪 Favorite Potion: Turning complex requirements into scalable systems<br>🐉 Patronus: Backend systems that don’t break in production<br>🏹 Boggart: Silent bugs with no logs 😅<br>🎯 What I’m Focused On<br><br>Right now, I’m working toward:<br><br>building high-quality backend systems for global products<br>contributing to teams that value clean architecture and real impact<br>securing a remote backend or full-stack role<br>⭐ Final Note<br><br>I don’t just build projects — I build systems that are designed to work, scale, and last in production.
+# 💫 About Me
+
+## 👋 Hi, I'm **Ashraful Islam**
+
+🚀 **Full-Stack Developer** focused on building **scalable backend systems** and **production-ready SaaS applications**
+
+---
+
+### 🧠 What I Do
+
+With **5+ years of experience** across **Bangladesh, India, and Sri Lanka**, I’ve built systems used in:
+
+- 🏗️ Government & infrastructure projects  
+- 📊 Data-driven applications  
+- 🌍 Large-scale web & mobile platforms  
+
+My work is focused on:
+
+- ⚡ Improving operational efficiency  
+- 📉 Reducing processing time  
+- 🛡️ Delivering reliable production systems  
+
+---
+
+### 🛠️ Core Stack
+
+**Backend:** Node.js • Express • PostgreSQL • Prisma  
+**Frontend:** React • Next.js  
+**Other:** REST APIs • JWT Auth • CI/CD • System Design  
+
+---
+
+### 🧩 Engineering Philosophy
+
+I don’t just build features — I design systems.
+
+I focus on:
+
+- 🧱 Clean architecture & separation of concerns  
+- ⚙️ Performance & query optimization  
+- 🔐 Security & production readiness  
+- 📦 Scalable & maintainable codebases  
+
+---
+
+### 🔥 What I’m Building Now
+
+- 🏢 Multi-tenant SaaS platforms  
+- 🔐 Secure REST APIs with authentication & roles  
+- 📊 Full-stack apps with dashboards & analytics  
+- ⚙️ CI/CD pipelines for production workflows  
+
+---
+
+### 🧙‍♂️ Developer Lore (Because why not 😄)
+
+- 🏠 **House:** Gryffindor — I build, ship, and solve under pressure  
+- 🪄 **Wand:** Node.js + Express + PostgreSQL (Prisma)  
+- 📜 **Spellbook:** REST APIs • JWT Auth • CI/CD  
+- 🧪 **Favorite Potion:** Turning complex requirements into scalable systems  
+- 🐉 **Patronus:** Backend systems that don’t break in production  
+- 🏹 **Boggart:** Silent bugs with no logs 😅  
+
+---
+
+### 🎯 Current Focus
+
+- 🌍 Building backend systems for global products  
+- 🤝 Working with teams that value clean architecture  
+- 💼 Securing a remote backend / full-stack role  
+
+---
+
+### ⭐ Final Note
+
+> I don’t just build projects —  
+> I build systems that **scale, perform, and survive in production**.
 
 
 ## 🌐 Socials:
